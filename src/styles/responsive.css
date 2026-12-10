@@ -1,0 +1,714 @@
+/* ==========================================================================
+   MediCare Plus – Responsive Stylesheet
+   Strict non-overlapping breakpoints:
+   - >= 1200px: Full Desktop (1440px, 1366px, 1280px)
+   - 992px..1199px: Compact Desktop / Tablet Landscape (1024px)
+   - 768px..991px: Tablet Layout (768px)
+   - <= 767px: Mobile Layout (767px)
+   - <= 575px: Small Mobile Layout (575px)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1024px Breakpoint Band (992px – 1199px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1199px) {
+  .nav-list {
+    gap: 15px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  .brand-logo img {
+    height: 42px;
+  }
+
+  .hero {
+    min-height: 360px;
+  }
+
+  .hero__content {
+    max-width: 500px;
+  }
+
+  .hero__title {
+    font-size: 32px;
+  }
+
+  .hero__photo-backdrop {
+    width: 52%;
+  }
+
+  .hero__trust {
+    gap: 12px;
+  }
+
+  .trust-item + .trust-item::before {
+    margin-right: 4px;
+  }
+
+  .services__grid {
+    gap: 16px;
+  }
+
+  .service-card {
+    padding: 20px 14px 18px;
+  }
+
+  /* Stack intro cleanly above the 3 cards so doctor cards breathe naturally */
+  .doctors__layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .doctors__intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  /* Reorganize products grid at 1024px to avoid card compression */
+  .products__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .appointment-card {
+    grid-template-columns: 33% 67%;
+  }
+
+  .appointment-card__info {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 26px 20px 44px;
+  }
+
+  .appointment-card__title br {
+    display: none;
+  }
+
+  .appointment-card__illustration {
+    width: 116px;
+  }
+
+  .form-row--3 {
+    grid-template-columns: 1.6fr 0.72fr 1.25fr;
+  }
+
+  .radio-group {
+    gap: 10px;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1.35fr 0.85fr 0.9fr 1.25fr 0.75fr;
+  }
+
+  .footer__col {
+    padding: 0 16px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   768px Tablet Layout Band (768px – 991px)
+   Separate from 767px mobile band
+   -------------------------------------------------------------------------- */
+@media (max-width: 991px) {
+  .top-bar__item--address,
+  .top-bar__sep--address {
+    display: none;
+  }
+
+  /* Transition nav cleanly to slide-in drawer when desktop links cannot fit */
+  .main-nav {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: inline-flex;
+  }
+
+  .hero {
+    min-height: 335px;
+  }
+
+  .hero__content {
+    max-width: 405px;
+  }
+
+  .hero__title {
+    font-size: 27px;
+  }
+
+  .hero__desc {
+    font-size: 13.5px;
+  }
+
+  .btn--hero {
+    min-width: 162px;
+    padding: 10px 16px;
+    font-size: 13.5px;
+  }
+
+  .hero__photo-backdrop {
+    width: 50%;
+  }
+
+  .hero__curve-outer {
+    width: 52%;
+  }
+
+  .hero__trust {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: start;
+    gap: 10px 22px;
+  }
+
+  .trust-item + .trust-item::before {
+    display: none;
+  }
+
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .doctors__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .products__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .section-header__subrow {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .section-view-all {
+    position: static;
+  }
+
+  .appointment-card {
+    grid-template-columns: 1fr;
+  }
+
+  .appointment-card__info {
+    flex-direction: row;
+    text-align: left;
+    padding: 24px 24px 36px;
+  }
+
+  .appointment-card__illustration {
+    width: 112px;
+  }
+
+  .steps-row {
+    gap: 10px;
+  }
+
+  .step-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .newsletter-banner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .newsletter-banner__right {
+    flex: none;
+    width: 100%;
+  }
+
+  .footer__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 18px;
+  }
+
+  .footer__col {
+    padding: 0 12px 0 0;
+    border-right: none;
+  }
+
+  .footer__col--brand {
+    grid-column: span 3;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   767px Mobile Layout Band (<= 767px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+  .section {
+    padding: 36px 0;
+  }
+
+  .top-bar {
+    font-size: 12px;
+    padding: 7px 0;
+  }
+
+  .top-bar__item--email,
+  .top-bar__sep--email,
+  .top-bar__follow {
+    display: none;
+  }
+
+  .header__inner {
+    min-height: 62px;
+  }
+
+  .brand-logo img {
+    height: 38px;
+  }
+
+  /* Hero vertically stacked */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    min-height: auto;
+    background: linear-gradient(180deg, #EAF7FC 0%, #E0F3FA 100%);
+  }
+
+  .hero__inner {
+    order: 1;
+    padding-top: 26px;
+    padding-bottom: 16px;
+  }
+
+  .hero__content {
+    max-width: 100%;
+  }
+
+  .hero__title {
+    font-size: 26px;
+  }
+
+  .nowrap-desktop {
+    white-space: normal;
+  }
+
+  .hero__bg-wrapper {
+    position: relative;
+    order: 2;
+    width: 100%;
+    height: 270px;
+  }
+
+  .hero__photo-backdrop {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero__doctor-img {
+    object-position: center top;
+  }
+
+  .hero__curve-outer {
+    display: none;
+  }
+
+  .hero__medical-cross {
+    left: 12%;
+    top: 16%;
+    width: 82px;
+    height: 82px;
+  }
+
+  .section-title {
+    font-size: 23px;
+    gap: 12px;
+  }
+
+  .title-line {
+    width: 34px;
+  }
+
+  /* Services: 2 columns */
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  /* Doctors: single column */
+  .doctors__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* Products: 2 columns */
+  .products__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .appointment-card__info {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px 38px;
+  }
+
+  .appointment-card__title {
+    font-size: 23px;
+  }
+
+  .appointment-card__form-wrap {
+    margin: 0 12px 12px;
+    padding: 18px 16px;
+  }
+
+  /* Single-column form fields */
+  .form-row--2,
+  .form-row--3,
+  .form-row--submit {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .radio-group {
+    height: auto;
+    padding-top: 4px;
+    flex-wrap: wrap;
+  }
+
+  /* How It Works vertical layout */
+  .steps-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    justify-items: center;
+  }
+
+  .step-item {
+    flex-direction: row;
+    text-align: left;
+    width: 100%;
+    max-width: 440px;
+    background-color: #F7FCFE;
+    border: 1px solid var(--color-card-border);
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
+  }
+
+  .step-arrow svg {
+    transform: rotate(90deg);
+  }
+
+  .newsletter-banner {
+    padding: 18px 16px;
+  }
+
+  .newsletter-banner__left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .footer__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px 18px;
+  }
+
+  .footer__col--brand {
+    grid-column: span 2;
+  }
+
+  .footer__bottom-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 6px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   575px Small Mobile Layout Band (<= 575px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 575px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .header__inner {
+    gap: 10px;
+  }
+
+  .brand-logo img {
+    height: 33px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hero__title {
+    font-size: 23px;
+    line-height: 1.24;
+  }
+
+  .hero__desc {
+    font-size: 13px;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .btn--hero {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero__trust {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 10px;
+  }
+
+  .trust-item + .trust-item::before {
+    display: none;
+  }
+
+  .hero__bg-wrapper {
+    height: 235px;
+  }
+
+  .section-title {
+    font-size: 20px;
+    gap: 10px;
+  }
+
+  .title-line {
+    width: 22px;
+  }
+
+  .section-subtitle {
+    font-size: 13px;
+  }
+
+  /* Services: 2 compact columns on 575px */
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .service-card {
+    padding: 16px 12px 15px;
+  }
+
+  .service-card__icon,
+  .service-card__icon svg {
+    width: 38px;
+    height: 38px;
+  }
+
+  .service-card__title {
+    font-size: 14px;
+  }
+
+  .service-card__desc {
+    font-size: 12px;
+  }
+
+  .products__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .product-card {
+    padding: 12px 11px 13px;
+  }
+
+  .product-card__media {
+    height: 98px;
+  }
+
+  .product-card__media img {
+    max-height: 92px;
+  }
+
+  .product-card__title {
+    font-size: 12.5px;
+    min-height: 35px;
+  }
+
+  .product-card__price {
+    font-size: 14.5px;
+  }
+
+  .btn--cart {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .doctor-card {
+    padding: 14px;
+  }
+
+  .doctor-card__avatar {
+    width: 78px;
+    height: 86px;
+  }
+
+  .newsletter-banner__title {
+    font-size: 16px;
+  }
+
+  .newsletter-form__group {
+    flex-direction: column;
+    border-radius: var(--radius-sm);
+  }
+
+  .newsletter-form__input {
+    border-bottom: 1px solid #D9ECF3;
+  }
+
+  .newsletter-form__btn {
+    width: 100%;
+    padding: 11px 16px;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .footer__col--brand {
+    grid-column: span 1;
+  }
+
+  .mobile-drawer {
+    width: 100%;
+  }
+}
+
+/* Very narrow viewports (< 400px) */
+@media (max-width: 400px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Inner Pages & Backend Responsive Rules */
+@media (max-width: 1199px) {
+  .catalog-grid,
+  .records-grid,
+  .doctors-detail-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 991px) {
+  .rx-layout,
+  .about-grid,
+  .contact-layout,
+  .inner-subgrid,
+  .health-services-grid,
+  .cart-page-layout {
+    grid-template-columns: 1fr;
+  }
+  .cart-checkout-col {
+    position: static;
+  }
+}
+
+@media (max-width: 767px) {
+  .page-banner__title {
+    font-size: 25px;
+  }
+  .catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .doctors-detail-grid,
+  .records-grid {
+    grid-template-columns: 1fr;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .catalog-search,
+  .catalog-sort {
+    width: 100%;
+  }
+}
+
+@media (max-width: 575px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .footer__bottom-right {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 991px) {
+  .product-detail-hero,
+  .reviews-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .product-specs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575px) {
+  .product-detail__title {
+    font-size: 22px;
+  }
+  .product-detail__img-wrap {
+    height: 220px;
+  }
+  .product-detail__img-wrap img {
+    max-height: 200px;
+  }
+  .product-detail__add-btn {
+    width: 100%;
+  }
+  .product-specs-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-tab-btn {
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+  .cart-page-item {
+    grid-template-columns: 72px 1fr;
+  }
+  .cart-page-item__thumb {
+    width: 72px;
+    height: 72px;
+  }
+  .cart-page-item__actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10px;
+    border-top: 1px dashed var(--color-card-border);
+  }
+}

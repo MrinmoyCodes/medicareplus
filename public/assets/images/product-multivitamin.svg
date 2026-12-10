@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <rect width="240" height="200" fill="#FFFFFF" />
+  <rect x="78" y="54" width="84" height="114" rx="14" fill="#F2F7FB" stroke="#0877B9" strokeWidth="2.5" />
+  <rect x="92" y="34" width="56" height="20" rx="5" fill="#071B59" />
+  <rect x="86" y="76" width="68" height="72" rx="6" fill="#FFFFFF" stroke="#D9E8F0" strokeWidth="1.5" />
+  <rect x="86" y="76" width="68" height="22" rx="6" fill="#0877B9" />
+  <text x="120" y="90" textAnchor="middle" fill="#FFFFFF" fontFamily="Arial, sans-serif" fontSize="9.5" fontWeight="bold">MULTIVITAMIN</text>
+  <text x="120" y="114" textAnchor="middle" fill="#071B59" fontFamily="Arial, sans-serif" fontSize="11" fontWeight="bold">+ Zinc</text>
+  <text x="120" y="129" textAnchor="middle" fill="#009C9A" fontFamily="Arial, sans-serif" fontSize="9.5" fontWeight="bold">30 Capsules</text>
+  <rect x="148" y="152" width="24" height="10" rx="5" transform="rotate(-25 148 152)" fill="#E88B2B" />
+  <rect x="172" y="156" width="22" height="10" rx="5" transform="rotate(15 172 156)" fill="#00A99D" />
+</svg>

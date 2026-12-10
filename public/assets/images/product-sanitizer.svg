@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <rect width="240" height="200" fill="#FFFFFF" />
+  <path d="M108 32H132V48H108V32Z" fill="#071B59" />
+  <path d="M118 22H144C147 22 149 24 149 27V30H118V22Z" fill="#009C9A" />
+  <rect x="78" y="48" width="84" height="122" rx="16" fill="#E6F7FE" stroke="#009C9A" strokeWidth="2.5" />
+  <rect x="88" y="72" width="64" height="76" rx="8" fill="#FFFFFF" />
+  <circle cx="120" cy="95" r="14" fill="#E8F7F5" />
+  <path d="M120 87V103M112 95H128" stroke="#009C9A" strokeWidth="3" strokeLinecap="round" />
+  <text x="120" y="124" textAnchor="middle" fill="#071B59" fontFamily="Arial, sans-serif" fontSize="10" fontWeight="bold">Sanitizer Gel</text>
+  <text x="120" y="138" textAnchor="middle" fill="#0877B9" fontFamily="Arial, sans-serif" fontSize="9">500 ml · 70%</text>
+</svg>

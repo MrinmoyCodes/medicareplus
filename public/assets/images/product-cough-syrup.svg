@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <rect width="240" height="200" fill="#FFFFFF" />
+  <rect x="64" y="46" width="66" height="122" rx="8" fill="#E8F7F5" stroke="#009C9A" strokeWidth="2.5" />
+  <rect x="64" y="46" width="66" height="26" rx="8" fill="#009C9A" />
+  <text x="97" y="63" textAnchor="middle" fill="#FFFFFF" fontFamily="Arial, sans-serif" fontSize="10" fontWeight="bold">HERBAL</text>
+  <text x="97" y="96" textAnchor="middle" fill="#071B59" fontFamily="Arial, sans-serif" fontSize="11" fontWeight="bold">Cough</text>
+  <text x="97" y="110" textAnchor="middle" fill="#071B59" fontFamily="Arial, sans-serif" fontSize="11" fontWeight="bold">Syrup</text>
+  <text x="97" y="128" textAnchor="middle" fill="#007E82" fontFamily="Arial, sans-serif" fontSize="9">100 ml</text>
+  <path d="M84 146C92 140 102 140 110 146" stroke="#009C9A" strokeWidth="2.5" strokeLinecap="round" />
+  <rect x="148" y="66" width="38" height="102" rx="10" fill="#A04016" />
+  <rect x="155" y="48" width="24" height="18" rx="3" fill="#071B59" />
+  <rect x="152" y="94" width="30" height="46" rx="4" fill="#FFFFFF" />
+  <circle cx="167" cy="117" r="8" fill="#00A99D" opacity="0.25" />
+  <path d="M167 112V122M162 117H172" stroke="#009C9A" strokeWidth="2.2" strokeLinecap="round" />
+</svg>
