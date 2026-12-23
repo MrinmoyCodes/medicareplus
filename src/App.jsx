@@ -1,5 +1,6 @@
 import React, { useRef, useState } from "react";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import { StoreProvider } from "./context/StoreContext";
 import TopBar from "./components/TopBar";
 import Header from "./components/Header";
@@ -101,6 +102,7 @@ export default function App() {
     <BrowserRouter>
       <StoreProvider>
         <AppShell />
+        <Analytics />
       </StoreProvider>
     </BrowserRouter>
   );
